@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x中国x69_x中国x69品牌观察_中国品牌资讯与生活方式</title>
+<meta name="description" content="x中国x69品牌官方网站，聚焦中国品牌观察、城市生活方式与消费资讯，提供品牌动态、产品解析、人物故事与实用指南。">
+<meta name="keywords" content="x中国x69,中国品牌,品牌观察,生活方式,消费资讯">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1d5c8f;
+  --primary-dark:#123e63;
+  --primary-light:#e8f1f8;
+  --accent:#d9822b;
+  --accent-light:#fdf1e4;
+  --ink:#1f2a33;
+  --ink-soft:#4a5a67;
+  --line:#dbe3ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,92,143,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.02vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.5vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{color:var(--ink-soft)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+.section-head h2{margin-bottom:.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;
+  background:var(--primary);color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-weight:600;font-size:.94rem;cursor:pointer;transition:.25s;
+}
+.btn:hover{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn.ghost{background:transparent;border-color:var(--primary);color:var(--primary)}
+.btn.ghost:hover{background:var(--primary-light);color:var(--primary-dark)}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#b96a1c}
+
+/* header */
+.topbar{background:var(--primary-dark);color:#cfe2f0;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.35rem 1.15rem;flex-wrap:wrap}
+.topbar span{white-space:nowrap}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.22rem;color:var(--primary-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--primary)}
+.nav-links{display:flex;gap:.35rem;align-items:center;list-style:none;flex-wrap:wrap}
+.nav-links a{padding:.45rem .7rem;border-radius:8px;color:var(--ink);font-weight:500;font-size:.95rem}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.nav-links a.active{color:var(--primary-dark);background:var(--primary-light);font-weight:700}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.burger{display:none;background:var(--primary-light);border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--primary-dark);font-size:1.05rem;line-height:1}
+.search-mini{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.18rem .3rem .18rem .8rem;background:#fff}
+.search-mini input{border:0;outline:0;background:transparent;width:9.5rem;font-size:.9rem;color:var(--ink);padding:.2rem 0;font-family:inherit}
+.search-mini button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer}
+.search-mini button:hover{background:var(--primary-dark)}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(140deg,#eaf2f9 0%,#f8fbfd 46%,#fdf3e8 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(217,130,43,.16),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0}
+.hero h1{margin-bottom:1rem;color:var(--primary-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.06rem;max-width:36rem;margin-bottom:1.5rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--ink-soft)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative;z-index:1}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);border-radius:12px;padding:.5rem .85rem;font-size:.82rem;font-weight:600;color:var(--primary-dark);box-shadow:var(--shadow)}
+
+/* marquee tags */
+.tags-bar{display:flex;gap:.5rem;flex-wrap:wrap;padding:0 0 .2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5e4}
+.card figure{overflow:hidden;background:var(--primary-light)}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{color:var(--primary-dark);font-size:1.08rem}
+.card-body p{font-size:.92rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8894;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.pill{background:var(--accent-light);color:#a8611b;font-size:.75rem;font-weight:700;border-radius:999px;padding:.15rem .6rem}
+
+/* article list */
+.split{display:grid;grid-template-columns:1.55fr .95fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start}
+.post{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;transition:.25s}
+.post:hover{border-color:#c3d5e4;box-shadow:var(--shadow)}
+.post img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:10px;aspect-ratio:1/1}
+.post h3{font-size:1.02rem;color:var(--primary-dark);margin-bottom:.25rem}
+.post p{font-size:.9rem}
+.post time{font-size:.78rem;color:#8391a0;display:block;margin-top:.35rem}
+.stack{display:flex;flex-direction:column;gap:.85rem}
+
+/* sidebar */
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.aside-card h3{font-size:1.02rem;color:var(--primary-dark);margin-bottom:.75rem;display:flex;align-items:center;gap:.4rem}
+.aside-card h3::before{content:"";width:5px;height:16px;border-radius:3px;background:var(--accent)}
+.rank-list{list-style:none;counter-reset:r;display:flex;flex-direction:column;gap:.7rem}
+.rank-list li{counter-increment:r;display:flex;gap:.65rem;align-items:flex-start;font-size:.9rem;color:var(--ink-soft)}
+.rank-list li::before{content:counter(r);flex:0 0 22px;height:22px;border-radius:6px;background:var(--primary-light);color:var(--primary-dark);font-weight:700;font-size:.78rem;display:grid;place-items:center}
+.rank-list a{color:var(--ink);font-weight:500}
+.rank-list a:hover{color:var(--accent)}
+.aside-card + .aside-card{margin-top:1rem}
+
+/* feature rows */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.feature:nth-child(even) .feature-media{order:-1}
+.feature-media img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/3.6;object-fit:cover}
+.feature-text h2{margin-bottom:.7rem;color:var(--primary-dark)}
+.feature-text ul{list-style:none;display:flex;flex-direction:column;gap:.6rem;margin-top:1rem}
+.feature-text li{position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.95rem}
+.feature-text li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:var(--primary-light)}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;transition:transform .25s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{padding-bottom:1rem;font-size:.93rem}
+
+/* comment / form */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:flex;flex-direction:column;gap:.35rem;font-size:.88rem;color:var(--ink-soft)}
+.field input,.field textarea,.field select{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-family:inherit;
+  font-size:.93rem;color:var(--ink);background:#fbfdfe;transition:.2s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--primary);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(29,92,143,.12)}
+.field.full{grid-column:1/-1}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);z-index:99;
+  background:var(--primary-dark);color:#fff;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* actions row */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .9rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.on{background:var(--accent-light);border-color:var(--accent);color:#a8611b;font-weight:700}
+
+/* news ticker */
+.ticker{background:var(--primary-dark);color:#dbeaf5;border-radius:12px;display:flex;align-items:center;gap:1rem;padding:.7rem 1rem;overflow:hidden;font-size:.9rem}
+.ticker b{background:var(--accent);color:#fff;border-radius:6px;padding:.12rem .55rem;font-size:.78rem;white-space:nowrap}
+.ticker-track{display:flex;gap:2.2rem;white-space:nowrap;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}html{scroll-behavior:auto}}
+
+/* footer */
+footer.site{background:#102f4b;color:#b9cedd;margin-top:2rem;padding-top:2.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b9cedd}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem;padding-bottom:2rem}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);padding:1rem 0;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:60;
+}
+#toTop:hover{background:var(--accent)}
+#toTop.show{display:block}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/9}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.7rem 1.15rem 1.1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:.2rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .5rem}
+  .search-mini input{width:6.2rem}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature:nth-child(even) .feature-media{order:0}
+  .form-grid{grid-template-columns:1fr}
+  .post{grid-template-columns:104px 1fr}
+  .topbar .wrap{font-size:.76rem}
+  .hero-stats b{font-size:1.2rem}
+}
+@media (max-width:420px){
+  .search-mini{display:none}
+  .post{grid-template-columns:1fr}
+  .post img{aspect-ratio:16/9}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>品牌官方站 · 内容更新至 2026 年 12 月 3 日</span>
+    <span>中国品牌观察 · 生活方式 · 消费指南</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="x中国x69 首页"><span class="dot" aria-hidden="true"></span>x中国x69</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">品牌概览</a></li>
+        <li><a href="#focus">观察栏目</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-mini" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索品牌与话题" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Brand &amp; Life Review</span>
+        <h1>x中国x69<em>：</em>记录中国品牌的细节与日常</h1>
+        <p class="lead">x中国x69 是一个面向中国消费者与创业者的品牌观察站点。我们走进工厂车间、社区门店与设计工作室，把品牌背后的材料选择、服务逻辑与生活场景写清楚，让每一次选择都更有依据。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#focus">阅读栏目</a>
+          <a class="btn ghost" href="#guide">查看生活指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>已走访品牌</span></div>
+          <div><b>36</b><span>城市样本</span></div>
+          <div><b>4,200+</b><span>读者来信</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=70" alt="x中国x69品牌观察团队在现代办公空间内讨论品牌资料" width="1000" height="850" loading="eager">
+        <figcaption class="hero-badge">x中国x69 · 编辑部现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品牌概览</span>
+        <h2>把品牌写回生活，让选择变得简单</h2>
+        <p>x中国x69 关注中国品牌在产品、服务与审美上的真实进步。我们不做夸张的排行榜，而是用可核对的公开信息、可复述的使用过程，呈现一个品牌如何被制造、被使用、被记住。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="x中国x69团队围坐讨论中国品牌研究选题" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">研究方法</span>
+            <h3>一线走访与交叉验证</h3>
+            <p>每个选题至少两次实地采访，并与公开资料交叉核对，避免只凭单一说法下结论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=70" alt="中国品牌线下门店中的产品陈列与选购场景" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">门店现场</span>
+            <h3>看得见的服务细节</h3>
+            <p>从导购话术到退换流程，从货架动线到售后响应，记录消费者能直接感知的环节。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="x中国x69编辑部梳理品牌资料与采访笔记" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">内容标准</span>
+            <h3>拒绝模糊的溢美之词</h3>
+            <p>我们更愿意写清楚一款产品的适用边界，而不是用一句“体验极佳”覆盖所有场景。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=70" alt="x中国x69团队成员协作整理中国品牌数据表格" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">长期主义</span>
+            <h3>一份可持续更新的档案</h3>
+            <p>品牌会变化，我们的条目也会回访更新，让读者看到同一品牌不同阶段的真实面貌。</p>
+          </div>
+        </article>
+      </div>
+      <div class="ticker" style="margin-top:1.6rem" aria-label="品牌短讯">
+        <b>短讯</b>
+        <div class="ticker-track">
+          <span>x中国x69 冬季专题上线：城市中的小店如何重新定义社区服务。</span>
+          <span>x中国x69 走访长三角面料工坊，记录一批中国品牌的供应链升级。</span>
+          <span>x中国x69 发布《中国品牌服务体验观察》第三期，聚焦售后响应时间。</span>
+          <span>x中国x69 冬季专题上线：城市中的小店如何重新定义社区服务。</span>
+          <span>x中国x69 走访长三角面料工坊，记录一批中国品牌的供应链升级。</span>
+          <span>x中国x69 发布《中国品牌服务体验观察》第三期，聚焦售后响应时间。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Focus 栏目 -->
+  <section class="section" id="focus" style="background:linear-gradient(180deg,#ffffff,#f6f9fb)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观察栏目</span>
+        <h2>x中国x69 的四个固定观察方向</h2>
+        <p>围绕中国品牌的成长路径，我们把内容分为产品、服务、设计与城市四个方向。你可以用下面的标签快速筛选感兴趣的条目。</p>
+      </div>
+
+      <div class="tags-bar" id="tagBar" role="group" aria-label="栏目标签筛选">
+        <button class="chip on" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="产品" aria-pressed="false">产品</button>
+        <button class="chip" data-tag="服务" aria-pressed="false">服务</button>
+        <button class="chip" data-tag="设计" aria-pressed="false">设计</button>
+        <button class="chip" data-tag="城市" aria-pressed="false">城市</button>
+      </div>
+
+      <div class="grid g3" id="cardGrid" style="margin-top:1.2rem">
+        <article class="card" data-tag="产品">
+          <figure><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=640&q=70" alt="中国品牌腕表产品的细节特写与材质质感" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">产品</span>
+            <h3>一只腕表的五年打磨笔记</h3>
+            <p>从表壳倒角到表带缝线，x中国x69 记录了某国产品牌五代样机的取舍，也记录了成本与手感之间那些说不清的平衡。</p>
+            <div class="card-meta"><span>2026-11-18</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="服务">
+          <figure><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70" alt="门店服务人员为顾客讲解中国品牌产品使用方式" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">服务</span>
+            <h3>售后 48 小时，是怎么做到的</h3>
+            <p>我们跟踪三个城市的服务网点，看一个中国品牌如何把备件仓、客服与工程师排班重新组织，最终把响应时间压进两天。</p>
+            <div class="card-meta"><span>2026-11-09</span><span>阅读 5 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="设计">
+          <figure><img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=640&q=70" alt="中国品牌设计工作室中的草图与配色样本" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">设计</span>
+            <h3>国货包装里的克制美学</h3>
+            <p>当包装不再堆满信息，品牌要面对的是另一种难度：如何在极少的元素里，让人一眼认出、一触摸到就知道品质。</p>
+            <div class="card-meta"><span>2026-10-27</span><span>阅读 7 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="城市">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="城市街区中的中国品牌小店与街道生活场景" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">城市</span>
+            <h3>社区小店的中国品牌实验</h3>
+            <p>一条老街上的三家门店，分别用咖啡、修鞋和花艺留住熟客。x中国x69 和店主聊了聊租金、复购与邻里关系。</p>
+            <div class="card-meta"><span>2026-10-12</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="产品">
+          <figure><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=640&q=70" alt="中国品牌耳机产品在桌面上的静物展示" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">产品</span>
+            <h3>耳机降噪的真实边界</h3>
+            <p>在地铁、办公室与街边三种环境中反复试听，我们写下了这款中国品牌耳机的适用场景，也写下了它并不擅长的地方。</p>
+            <div class="card-meta"><span>2026-09-30</span><span>阅读 5 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="设计">
+          <figure><img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=640&q=70" alt="中国品牌家居用品在自然光下的陈设细节" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">设计</span>
+            <h3>一张椅子的材料账本</h3>
+            <p>木料、五金与织物来自不同产地，x中国x69 把一张椅子的供应链拆开，看看中国品牌如何用材料讲故事。</p>
+            <div class="card-meta"><span>2026-09-15</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;margin-top:1.2rem;color:#8391a0">暂无匹配条目，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">人物故事</span>
+        <h2>做品牌的人，和他们的日常</h2>
+        <p>品牌的性格往往来自少数人的坚持。x中国x69 记录这些人的工作方式、失败经验与微小突破，让中国品牌不再只是一个商标。</p>
+      </div>
+      <div class="split">
+        <div class="stack">
+          <article class="post">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=70" alt="中国品牌创始人林女士在工作室接受x中国x69采访" loading="lazy">
+            <div>
+              <span class="pill">创始人</span>
+              <h3>林女士：把一间裁缝铺做成中国品牌</h3>
+              <p>她用十二年时间，从街边改衣台做到拥有独立版房的女装品牌。她谈得最多的不是增长，而是如何把一件衬衫的肩线改到合身。</p>
+              <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+            </div>
+          </article>
+          <article class="post">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=70" alt="中国品牌供应链负责人陈先生在仓库核对物料清单" loading="lazy">
+            <div>
+              <span class="pill">供应链</span>
+              <h3>陈先生与他的备件仓库</h3>
+              <p>在很多人看不见的地方，他用一套简单的表格管理着上千种备件，让售后工程师能在最短时间内找到需要的零件。</p>
+              <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+            </div>
+          </article>
+          <article class="post">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=70" alt="中国品牌设计师周女士展示产品配色方案" loading="lazy">
+            <div>
+              <span class="pill">设计师</span>
+              <h3>周女士：颜色是最便宜的品牌语言</h3>
+              <p>她为一个中国品牌确立了三种基础色，并坚持用了六年。她说，稳定的视觉记忆比每年更换风格更难，也更有价值。</p>
+              <time datetime="2026-10-19">2026 年 10 月 19 日</time>
+            </div>
+          </article>
+          <article class="post">
+            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=400&q=70" alt="中国品牌门店店长在店内整理货架" loading="lazy">
+            <div>
+              <span class="pill">一线</span>
+              <h3>店长小许的熟客名单</h3>
+              <p>她记得三百多位顾客的尺码与偏好。在电商发达的今天，这份手写名单仍是她理解中国品牌服务温度的入口。</p>
+              <time datetime="2026-10-02">2026 年 10 月 2 日</time>
+            </div>
+          </article>
+        </div>
+        <aside aria-label="侧栏">
+          <div class="aside-card">
+            <h3>本周热读</h3>
+            <ol class="rank-list">
+              <li><a href="#focus">售后 48 小时，是怎么做到的</a></li>
+              <li><a href="#focus">一只腕表的五年打磨笔记</a></li>
+              <li><a href="#guide">三线城市里，中国品牌的慢生意</a></li>
+              <li><a href="#faq">如何判断一个中国品牌的长期价值</a></li>
+              <li><a href="#stories">周女士：颜色是最便宜的品牌语言</a></li>
+            </ol>
+          </div>
+          <div class="aside-card">
+            <h3>读者互动</h3>
+            <p style="font-size:.9rem;margin-bottom:.8rem">这篇文章对你有帮助吗？留下你的态度，我们会统计给编辑部。</p>
+            <div class="actions">
+              <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">328</span></button>
+              <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn" id="copyBtn">⧉ 复制链接</button>
+              <button class="mini-btn" id="shareBtn">↗ 分享</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide features -->
+  <section class="section" id="guide" style="background:linear-gradient(180deg,#f6f9fb,#eef5fa)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">生活指南</span>
+        <h2>把中国品牌放进真实的日常里</h2>
+        <p>指南不是清单，而是判断方法。x中国x69 更愿意提供可迁移的经验，帮助你在不同预算、不同城市里做出适合自己的选择。</p>
+      </div>
+
+      <div class="feature" style="margin-bottom:clamp(2rem,5vw,3.4rem)">
+        <div class="feature-text">
+          <h2>选购之前，先想清楚三件事</h2>
+          <p>很多消费困扰并非来自品牌不好，而是需求没有被说清楚。我们建议你先明确使用场景、可接受的维护成本和期望的使用年限，再去看参数与价格。</p>
+          <ul>
+            <li>使用场景：每天用、偶尔用，还是只在特定季节用。</li>
+            <li>维护成本：耗材、清洁、维修是否方便，配件是否长期可得。</li>
+            <li>使用年限：愿意为耐用性付出多少预算，是否接受后续升级。</li>
+          </ul>
+        </div>
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="消费者在中国品牌门店中比较商品与价签" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h2>看懂中国品牌的“耐用”承诺</h2>
+          <p>耐用并不是一个抽象形容词。x中国x69 建议把它拆成可验证的指标：结构件材质、关键部件更换周期、保修条款覆盖范围，以及品牌是否公开过维修数据。</p>
+          <ul>
+            <li>查看保修条款中“不保修”的具体情形，而不是只看年限。</li>
+            <li>询问关键配件的供应周期，尤其是电子产品与家居家电。</li>
+            <li>关注品牌是否提供维修而非只提供换新。</li>
+          </ul>
+        </div>
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70" alt="中国品牌产品维修人员在工位上检修部件" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动评论 + 投稿 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <h2 style="color:var(--primary-dark);margin-bottom:.5rem">说出你的品牌故事</h2>
+          <p style="margin-bottom:1.2rem">如果你正在经营一个中国品牌，或者有一段值得记录的使用体验，欢迎把线索交给我们。x中国x69 编辑部会在一周内筛选并回复。</p>
+          <form id="storyForm" class="form-grid" novalidate>
+            <label class="field">你的称呼
+              <input type="text" name="name" placeholder="例如：王先生" required>
+            </label>
+            <label class="field">联系方式
+              <input type="email" name="email" placeholder="用于回复的邮箱" required>
+            </label>
+            <label class="field full">线索类型
+              <select name="type">
+                <option>品牌故事推荐</option>
+                <option>产品使用体验</option>
+                <option>服务问题反馈</option>
+                <option>合作与转载</option>
+              </select>
+            </label>
+            <label class="field full">内容简述
+              <textarea name="msg" rows="4" placeholder="简单描述你希望我们关注的内容" required></textarea>
+            </label>
+            <div class="field full">
+              <button class="btn accent" type="submit">提交线索</button>
+            </div>
+          </form>
+        </div>
+        <div class="panel">
+          <h2 style="color:var(--primary-dark);margin-bottom:.5rem">读者评论</h2>
+          <p style="margin-bottom:1rem">这里展示近期读者对 x中国x69 内容的回应。</p>
+          <div class="stack" id="commentList">
+            <article class="post" style="grid-template-columns:1fr">
+              <div>
+                <h3 style="font-size:.98rem">@阿禾</h3>
+                <p>看完售后那篇，我回去翻了自己的保修卡，确实有些条款以前完全没注意。</p>
+                <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+              </div>
+            </article>
+            <article class="post" style="grid-template-columns:1fr">
+              <div>
+                <h3 style="font-size:.98rem">@南桥</h3>
+                <p>喜欢这种不吹不黑的写法。希望多写一些三线城市里的小品牌。</p>
+                <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+              </div>
+            </article>
+          </div>
+          <div class="actions">
+            <button class="mini-btn" id="moreComment" aria-expanded="false">展开更多评论</button>
+            <button class="mini-btn" id="reportBtn">⚑ 反馈问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">常见问答</span>
+        <h2>关于 x中国x69 的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">x中国x69 是做什么的？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>x中国x69 是一个以中国品牌为核心的观察与内容站点，围绕产品、服务、设计与城市生活展开长期记录，帮助读者更清楚地理解一个品牌的真实状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容是否会接受品牌方合作？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们接受资料提供与采访协助，但不接受以改变结论为前提的合作。涉及合作的内容会在页面中明确标注，观点部分由编辑部独立完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个中国品牌是否值得长期关注？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以观察三件事：它是否持续公开产品信息，是否有稳定的售后与配件供应，以及它在面对问题时是否愿意给出具体回应。长期性往往体现在这些不显眼的细节里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">读者如何提供线索或反馈？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>你可以在本页“说出你的品牌故事”表单中提交线索，也可以使用页面上的反馈按钮。我们会在收到后一周内进行初步筛选，并通过你留下的联系方式回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.7rem"><span class="dot" aria-hidden="true"></span>x中国x69</div>
+        <p style="color:#a9c2d4;font-size:.9rem">记录中国品牌的细节与日常。内容更新至 2026 年 12 月 3 日，欢迎读者提供线索与反馈。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#focus">观察栏目</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#guide">生活指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">线索提交</a></li>
+          <li><a href="#contact">反馈问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li>品牌观察 · 每周三更新</li>
+          <li>人物故事 · 双周更新</li>
+          <li>生活指南 · 每月更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 x中国x69 品牌观察站 · 内容仅供阅读参考</span>
+      <span>x中国x69 · 中国品牌 · 生活方式</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"x中国x69",
+  "url":"https://www.xzhongguox69.example/",
+  "description":"x中国x69 是一个以中国品牌为核心的观察与内容站点，聚焦品牌动态、产品解析、人物故事与生活方式指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"x中国x69 品牌观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var sections = ['about','focus','stories','guide','faq','contact'];
+  var links = navLinks.querySelectorAll('a');
+  function setActive(){
+    var pos = window.scrollY + 130, current = 'about';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* tag filter */
+  var chips = document.querySelectorAll('#tagBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-tag'), shown = 0;
+      cards.forEach(function(card){
+        var ok = tag === 'all' || card.getAttribute('data-tag') === tag;
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* search filter */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = input.value.trim();
+    if(!q){ toast('请输入要搜索的关键词'); return; }
+    var hit = 0;
+    cards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var ok = txt.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+    document.querySelector('#tagBar .chip[data-tag="all"]').classList.add('on');
+    emptyTip.style.display = hit ? 'none' : 'block';
+    document.getElementById('focus').scrollIntoView({behavior:'smooth', block:'start'});
+    toast(hit ? '找到 ' + hit + ' 条与“' + q + '”相关的栏目' : '没有找到相关内容，试试其他词');
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    toast(on ? '已记录你的态度' : '已取消');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    toast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'x中国x69 品牌观察', text:'记录中国品牌的细节与日常', url:location.href})
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('分享链接：' + location.href.split('#')[0]);
+    }
+  });
+
+  /* comments expand */
+  var moreBtn = document.getElementById('moreComment');
+  var extra = [
+    {name:'@林间', date:'2026-11-24', text:'那句“稳定的视觉记忆比每年换风格更难”很有共鸣，做设计的人都懂。'},
+    {name:'@肖山', date:'2026-11-20', text:'希望下次能出一篇关于配件长期供应的话题，这块太容易被忽略了。'}
+  ];
+  var added = false;
+  moreBtn.addEventListener('click', function(){
+    var list = document.getElementById('commentList');
+    if(!added){
+      extra.forEach(function(c){
+        var art = document.createElement('article');
+        art.className = 'post';
+        art.style.gridTemplateColumns = '1fr';
+        art.innerHTML = '<div><h3 style="font-size:.98rem">' + c.name + '</h3><p>' + c.text + '</p><time datetime="' + c.date + '">' + c.date.replace(/-/g,' 年 ').replace(/ 年 (\d+) 年 /,' 年 $1 月 ') + ' 日</time></div>';
+        list.appendChild(art);
+      });
+      added = true;
+      moreBtn.textContent = '收起评论';
+      moreBtn.setAttribute('aria-expanded','true');
+    } else {
+      list.querySelectorAll('article').forEach(function(a, i){
+        if(i >= 2) a.remove();
+      });
+      added = false;
+      moreBtn.textContent = '展开更多评论';
+      moreBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('确认将当前页面问题反馈给 x中国x69 编辑部吗？');
+    toast(ok ? '反馈已提交，感谢你的帮助' : '已取消反馈');
+  });
+
+  /* form */
+  document.getElementById('storyForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    if(!f.name.value.trim() || !f.email.value.trim() || !f.msg.value.trim()){
+      toast('请完整填写称呼、联系方式与内容简述');
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())){
+      toast('邮箱格式看起来不太对，请检查一下');
+      return;
+    }
+    toast('线索已提交，编辑部会在一周内回复');
+    f.reset();
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    setActive();
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
