@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美乌鸦星空果冻星空无限皇家_沉浸式星空创意体验_天美乌鸦官方品牌站</title>
+<meta name="description" content="天美乌鸦星空果冻星空无限皇家官方品牌站，专注星空果冻创意体验与无限遐想，分享皇家级视觉美学、品牌故事与用户口碑，打造沉浸式星空生活方式。">
+<meta name="keywords" content="天美乌鸦,星空果冻,星空无限,皇家,天美乌鸦星空果冻">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f3b;
+  --ink-2:#2c3160;
+  --violet:#5b4bff;
+  --violet-2:#8a7dff;
+  --gold:#e7b45a;
+  --gold-soft:#f6e3bd;
+  --mint:#5fd8c4;
+  --bg:#f4f3fb;
+  --bg-2:#ffffff;
+  --line:#e2e0f0;
+  --text:#2a2d45;
+  --text-soft:#5c6078;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,38,110,.10);
+  --shadow-lg:0 22px 50px rgba(43,38,110,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink);margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--violet);color:#fff;padding:10px 16px;border-radius:0 0 12px 0;z-index:200}
+.skip:focus{left:0}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,243,251,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#fff8e7 0 6%,transparent 7%),
+             radial-gradient(circle at 70% 65%,#ffe9b8 0 4%,transparent 5%),
+             linear-gradient(140deg,var(--violet) 0%,#3a2fbd 55%,#1b1f3b 100%);
+  box-shadow:0 6px 16px rgba(91,75,255,.35);
+  position:relative;
+}
+.logo .mark::after{
+  content:"";position:absolute;inset:9px;border-radius:8px;
+  border:1px solid rgba(255,255,255,.45);
+}
+nav.main ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 13px;border-radius:999px;font-size:.93rem;color:var(--text-soft);
+  transition:background .25s,color .25s,transform .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#fff;color:var(--violet);transform:translateY(-1px);outline:none}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(91,75,255,.3)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.header-cta{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;
+  background:linear-gradient(135deg,var(--violet),#3a2fbd);color:#fff;font-size:.9rem;font-weight:600;
+  box-shadow:0 8px 20px rgba(91,75,255,.3);transition:transform .25s,box-shadow .25s;
+}
+.header-cta:hover,.header-cta:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,255,.4);outline:none}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 520px at 78% -10%,#4a3fe0 0%,transparent 62%),
+             radial-gradient(800px 420px at 8% 110%,#2e2678 0%,transparent 60%),
+             linear-gradient(160deg,#161a35 0%,#242a5c 55%,#332b7a 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(1.6px 1.6px at 12% 22%,rgba(255,255,255,.9),transparent 100%),
+    radial-gradient(1.2px 1.2px at 28% 68%,rgba(255,255,255,.7),transparent 100%),
+    radial-gradient(1.8px 1.8px at 46% 16%,rgba(255,255,255,.85),transparent 100%),
+    radial-gradient(1.2px 1.2px at 63% 54%,rgba(255,255,255,.6),transparent 100%),
+    radial-gradient(2px 2px at 79% 30%,rgba(255,236,190,.95),transparent 100%),
+    radial-gradient(1.4px 1.4px at 88% 74%,rgba(255,255,255,.75),transparent 100%),
+    radial-gradient(1.2px 1.2px at 36% 88%,rgba(255,255,255,.6),transparent 100%),
+    radial-gradient(1.6px 1.6px at 92% 12%,rgba(255,236,190,.8),transparent 100%);
+  opacity:.9;
+  animation:twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.45}to{opacity:1}}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;
+  align-items:center;padding:clamp(48px,7vw,92px) 0 clamp(54px,8vw,100px);
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;color:var(--gold-soft);border:1px solid rgba(231,180,90,.5);
+  padding:5px 14px;border-radius:999px;margin-bottom:20px;background:rgba(231,180,90,.08);
+}
+.hero h1{color:#fff;text-shadow:0 6px 26px rgba(0,0,0,.3)}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(100deg,#ffe9b8,#e7b45a 60%,#ffe1a0);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:#cfd0ef;font-size:clamp(.98rem,1.3vw,1.08rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;
+  padding:12px 24px;border-radius:999px;font-size:.95rem;font-weight:600;font-family:inherit;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#d99b35);color:#2a1f06;box-shadow:0 12px 26px rgba(231,180,90,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(231,180,90,.45);outline:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);transform:translateY(-2px);outline:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--gold-soft);letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#b9bade}
+.hero-visual{position:relative}
+.hero-visual .orbit{
+  position:absolute;inset:-8% -4% auto auto;width:78%;aspect-ratio:1;border-radius:50%;
+  border:1px dashed rgba(255,255,255,.25);animation:spin 26s linear infinite;
+}
+.hero-visual .orbit::after{
+  content:"";position:absolute;top:6%;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 18px 4px rgba(231,180,90,.7);
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-card{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-card:hover img{transform:scale(1.05)}
+.hero-card .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 22px 18px;
+  background:linear-gradient(180deg,transparent,rgba(12,10,40,.85));
+  font-size:.86rem;color:#e8e7ff;
+}
+.hero-card .badge{
+  position:absolute;top:16px;left:16px;background:rgba(255,255,255,.92);color:var(--ink);
+  padding:6px 14px;border-radius:999px;font-size:.76rem;font-weight:700;letter-spacing:1px;
+}
+/* ---------- section base ---------- */
+section{padding:clamp(52px,7vw,86px) 0}
+.section-head{max-width:720px;margin:0 auto clamp(28px,4vw,44px);text-align:center}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--violet);
+  font-weight:700;text-transform:uppercase;margin-bottom:10px;
+}
+.section-head p{color:var(--text-soft);margin:0}
+.alt{background:var(--bg-2)}
+/* ---------- about / feature grid ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about-copy p{color:var(--text-soft)}
+.about-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;transition:transform .8s}
+.about-figure:hover img{transform:scale(1.04)}
+.about-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:30px 20px 14px;font-size:.82rem;color:#eee;
+  background:linear-gradient(180deg,transparent,rgba(20,16,56,.82));
+}
+.ticks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--text-soft);font-size:.95rem}
+.ticks li::before{
+  content:"✦";color:var(--gold);font-size:1rem;line-height:1.7;flex:0 0 auto;
+}
+/* ---------- cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d3cffa}
+.card .thumb{overflow:hidden;position:relative}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .7s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .thumb .tag{
+  position:absolute;top:12px;left:12px;background:rgba(27,31,59,.82);color:#fff;
+  font-size:.72rem;letter-spacing:1px;padding:4px 12px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--text-soft);font-size:.93rem;margin-bottom:1em}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--text-soft)}
+.chip{
+  display:inline-block;padding:3px 11px;border-radius:999px;background:#efedff;color:var(--violet);
+  font-size:.75rem;font-weight:600;
+}
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.filter-btn{
+  font-family:inherit;cursor:pointer;font-size:.88rem;padding:8px 18px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--text-soft);transition:all .25s;
+}
+.filter-btn:hover{border-color:var(--violet-2);color:var(--violet)}
+.filter-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(91,75,255,.3)}
+.filter-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--violet),#3a2fbd);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(91,75,255,.28)}
+.empty-note{text-align:center;color:var(--text-soft);padding:30px 0;display:none}
+/* ---------- search ---------- */
+.search-box{display:flex;gap:10px;max-width:520px;margin:0 auto 26px}
+.search-box input{
+  flex:1;font-family:inherit;font-size:.95rem;padding:12px 18px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--text);
+}
+.search-box input:focus{outline:none;border-color:var(--violet-2);box-shadow:0 0 0 3px rgba(91,75,255,.18)}
+.search-box button{border-radius:999px;padding:12px 22px;background:var(--ink);color:#fff;border:none;cursor:pointer;font-family:inherit;font-weight:600;transition:background .25s}
+.search-box button:hover{background:var(--violet)}
+/* ---------- timeline ---------- */
+.timeline{position:relative;display:grid;gap:26px;max-width:840px;margin:0 auto}
+.timeline::before{
+  content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--violet),var(--gold));opacity:.45;
+}
+.tl-item{position:relative;padding-left:50px}
+.tl-item::before{
+  content:"";position:absolute;left:8px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--violet);box-shadow:0 0 0 4px rgba(91,75,255,.12);
+}
+.tl-item h3{margin-bottom:.2em}
+.tl-item .year{font-size:.8rem;font-weight:700;color:var(--gold);letter-spacing:2px}
+.tl-item p{color:var(--text-soft);font-size:.95rem;margin:0}
+/* ---------- quotes ---------- */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote{
+  background:linear-gradient(160deg,#fff,#f6f5ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px 24px;position:relative;transition:transform .3s,box-shadow .3s;
+}
+.quote:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.quote::before{content:"“";font-size:3rem;line-height:1;color:var(--violet-2);opacity:.4;display:block;margin-bottom:-.2em}
+.quote p{font-size:.94rem;color:var(--text-soft)}
+.quote .who{display:flex;align-items:center;gap:12px;margin-top:14px}
+.quote .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.quote .who b{display:block;font-size:.9rem;color:var(--ink)}
+.quote .who span{font-size:.78rem;color:var(--text-soft)}
+/* ---------- faq ---------- */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;
+  transition:box-shadow .25s,border-color .25s;
+}
+.faq details[open]{border-color:#d3cffa;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:17px 30px 17px 0;font-weight:600;color:var(--ink);
+  position:relative;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--violet);font-weight:400;transition:transform .25s;
+}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq summary:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(91,75,255,.25);border-radius:8px}
+.faq .ans{padding:0 0 18px;color:var(--text-soft);font-size:.93rem}
+/* ---------- interaction row ---------- */
+.engage{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-size:.88rem;cursor:pointer;
+  padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--text-soft);
+  transition:all .25s;
+}
+.pill-btn:hover{border-color:var(--violet-2);color:var(--violet);transform:translateY(-2px)}
+.pill-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(91,75,255,.3)}
+.pill-btn.active{background:linear-gradient(135deg,#ffe9b8,#e7b45a);color:#3a2a05;border-color:transparent;font-weight:600}
+.pill-btn.saved{background:#efedff;color:var(--violet);border-color:#d3cffa;font-weight:600}
+/* ---------- subscribe ---------- */
+.cta-band{
+  background:radial-gradient(700px 300px at 15% 10%,#3a2fbd,transparent 70%),
+             linear-gradient(140deg,#1b1f3b,#2c3160 70%,#3a2f8c);
+  color:#fff;border-radius:26px;padding:clamp(30px,5vw,54px);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(231,180,90,.35),transparent 68%);
+}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:#cfd0ef;max-width:44em;position:relative}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap;max-width:520px;margin-top:22px;position:relative}
+.sub-form input{
+  flex:1;min-width:200px;font-family:inherit;font-size:.95rem;padding:13px 20px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;
+}
+.sub-form input::placeholder{color:#b9bade}
+.sub-form input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(231,180,90,.3)}
+.sub-msg{font-size:.86rem;color:var(--gold-soft);margin-top:12px;min-height:1.4em;position:relative}
+/* ---------- footer ---------- */
+footer.site{background:#141732;color:#a9acc9;padding:56px 0 28px;margin-top:10px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:1px}
+.foot-grid ul{list-style:none;padding:0;display:grid;gap:9px;font-size:.88rem}
+.foot-grid a{color:#a9acc9;transition:color .2s}
+.foot-grid a:hover,.foot-grid a:focus-visible{color:var(--gold-soft);outline:none}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:14px}
+.foot-brand .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(140deg,var(--violet),#1b1f3b);box-shadow:0 6px 14px rgba(91,75,255,.4);position:relative}
+.foot-brand .mark::after{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.4);border-radius:6px}
+.foot-brand p{font-size:.86rem;color:#a9acc9;margin:0}
+.foot-note{font-size:.83rem;color:#8a8db0;line-height:1.9}
+.copy{border-top:1px solid #262a4d;margin-top:38px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#7f83a8}
+/* ---------- toast / modal / top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:300;
+  background:rgba(27,31,59,.95);color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:22px;z-index:150;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:linear-gradient(135deg,var(--violet),#3a2fbd);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(91,75,255,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.modal{
+  position:fixed;inset:0;z-index:250;display:none;align-items:center;justify-content:center;padding:20px;
+  background:rgba(14,16,38,.6);backdrop-filter:blur(4px);
+}
+.modal.open{display:flex;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal-box{
+  background:#fff;border-radius:22px;max-width:480px;width:100%;padding:34px 30px;position:relative;
+  box-shadow:var(--shadow-lg);animation:pop .3s ease;
+}
+@keyframes pop{from{transform:translateY(16px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.3em}
+.modal-box p{color:var(--text-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:none;
+  background:var(--bg);color:var(--text-soft);cursor:pointer;font-size:1.1rem;transition:background .2s;
+}
+.modal-close:hover{background:#e6e3fb;color:var(--violet)}
+.modal-close:focus-visible{outline:3px solid rgba(91,75,255,.4)}
+.stars{color:var(--gold);letter-spacing:2px}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:38px}
+  .hero-visual{max-width:520px;margin:0 auto}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:rgba(244,243,251,.98);border-bottom:1px solid var(--line);
+    padding:14px 20px 20px;box-shadow:0 18px 30px rgba(43,38,110,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{padding:11px 14px;border-radius:12px}
+  .nav-toggle{display:flex}
+  .header-cta{display:none}
+  .bar{position:relative}
+  .cards{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .hero-stats strong{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  section{padding:44px 0}
+  .timeline::before{left:11px}
+  .tl-item{padding-left:38px}
+  .tl-item::before{left:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="天美乌鸦星空果冻星空无限皇家 首页">
+      <span class="mark" aria-hidden="true"></span>
+      天美乌鸦星空果冻星空无限皇家
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#flavor">星空风味</a></li>
+        <li><a href="#journey">皇家历程</a></li>
+        <li><a href="#voices">用户口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">加入星空计划</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">✦ SKY JELLY · ROYAL EDITION</span>
+        <h1 id="heroTitle">天美乌鸦星空果冻星空无限皇家，把一整片<em>星空</em>装进果冻</h1>
+        <p class="lead">在夜色最深处，乌鸦掠过银河，留下会发光的果冻晶体。天美乌鸦星空果冻星空无限皇家以星空为灵感，用细腻口感与皇家级工艺，为每一次品尝赋予无限想象。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flavor">探索星空风味</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>星空风味谱系</span></div>
+          <div><strong>38</strong><span>皇家工艺环节</span></div>
+          <div><strong>96%</strong><span>用户重复选择</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit" aria-hidden="true"></div>
+        <figure class="hero-card" style="margin:0">
+          <span class="badge">INFINITE SKY</span>
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=70" alt="天美乌鸦星空果冻星空无限皇家主题的深蓝星空与银河背景" width="900" height="675" loading="eager">
+          <figcaption class="cap">星空无限系列 · 以银河为灵感的光泽果冻，入口是柔软的星河。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="kicker">Brand Story</span>
+          <h2 id="storyTitle">天美乌鸦：从一只夜行乌鸦开始的星空叙事</h2>
+          <p>天美乌鸦的品牌原点，来自一次深夜的观星记录。团队在郊外守候流星雨时，看见一只乌鸦安静地停在树枝上，羽翼映着银河的微光。那一刻，"星空果冻"的构想诞生了：让果冻像夜空一样通透，让口感像星光一样轻柔。</p>
+          <p>此后，天美乌鸦星空果冻星空无限皇家正式确立"皇家级"标准——从原料筛选、糖度曲线到晶体折射率，都以更严苛的方式打磨。我们希望它不只是一份甜品，而是一段可以被品尝的星空记忆。</p>
+          <ul class="ticks">
+            <li>坚持小批量冷萃工艺，保留果冻晶体的自然通透感与细腻弹性。</li>
+            <li>以星空色谱规划风味，每一款都对应一段夜空意象与情绪。</li>
+            <li>皇家级品控复核，从原料到成品经历多道人工确认环节。</li>
+            <li>重视可持续包装，让星空无限的理念延伸到日常选择中。</li>
+          </ul>
+        </div>
+        <figure class="about-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=900&q=70" alt="天美乌鸦星空果冻星空无限皇家品牌故事对应的银河夜空与星光氛围" width="900" height="720" loading="lazy">
+          <figcaption>夜行乌鸦与银河相遇的瞬间，成为天美乌鸦品牌的视觉起点。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味 -->
+  <section id="flavor" class="alt" aria-labelledby="flavorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Flavor Map</span>
+        <h2 id="flavorTitle">星空风味谱系：十二种夜空，十二种口感</h2>
+        <p>从深蓝到暖金，天美乌鸦星空果冻以风味标签划分星空层次。点击标签即可筛选你感兴趣的星空果冻风味。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="星空风味标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部星空</button>
+        <button class="filter-btn" data-filter="nebula" aria-pressed="false">星云系</button>
+        <button class="filter-btn" data-filter="galaxy" aria-pressed="false">银河系</button>
+        <button class="filter-btn" data-filter="royal" aria-pressed="false">皇家限定</button>
+      </div>
+      <div class="cards" id="flavorCards">
+        <article class="card" data-cat="nebula">
+          <div class="thumb">
+            <span class="tag">星云系</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="星云系天美乌鸦星空果冻的淡紫色夜空与雾状星云视觉" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>紫罗兰星云</h3>
+            <p>以紫罗兰与蓝莓冷萃为底，入口是雾状轻盈的酸甜，尾调带着淡淡的接骨木花香，适合夜晚独处时慢慢品尝。</p>
+            <div class="card-foot"><span class="chip">轻盈</span><span>折射度 ★★★★</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="galaxy">
+          <div class="thumb">
+            <span class="tag">银河系</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="银河系星空果冻对应的深蓝山脊与星河远景" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>银河海盐青提</h3>
+            <p>青提的清甜叠加极轻的海盐尾韵，像银河在舌尖缓缓流动。晶体通透度极高，是星空无限系列的经典代表。</p>
+            <div class="card-foot"><span class="chip">清爽</span><span>折射度 ★★★★★</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="royal">
+          <div class="thumb">
+            <span class="tag">皇家限定</span>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="皇家限定天美乌鸦星空果冻的暖金色星轨与光晕视觉" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>皇冠蜂蜜金桂</h3>
+            <p>蜂蜜与金桂在低温中缓慢融合，口感厚而不腻。皇家限定版采用更长的静置时间，让甜味层次更圆润。</p>
+            <div class="card-foot"><span class="chip">醇厚</span><span>折射度 ★★★★☆</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="nebula">
+          <div class="thumb">
+            <span class="tag">星云系</span>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="星云系果冻对应的粉色霞光与层叠云海天空" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>晚霞莓果星云</h3>
+            <p>覆盆子与白桃交织出粉金色泽，酸甜平衡，入口像黄昏最后一抹云霞，适合作为下午茶的轻盈收尾。</p>
+            <div class="card-foot"><span class="chip">果香</span><span>折射度 ★★★☆</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="galaxy">
+          <div class="thumb">
+            <span class="tag">银河系</span>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70" alt="银河系星空果冻对应的浩瀚星河与深空背景" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>深空黑加仑</h3>
+            <p>黑加仑的浓郁果酸被柔和奶香包裹，颜色接近深空蓝紫，是星空无限系列里最有存在感的一款。</p>
+            <div class="card-foot"><span class="chip">浓郁</span><span>折射度 ★★★★</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="royal">
+          <div class="thumb">
+            <span class="tag">皇家限定</span>
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=700&q=70" alt="皇家限定星空果冻对应的金色星轨与深蓝夜空" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>极光香槟梨</h3>
+            <p>香槟梨的清冽与极光般的青绿色泽相呼应，气泡感轻盈，适合作为节日与纪念日的星空果冻选择。</p>
+            <div class="card-foot"><span class="chip">清冽</span><span>折射度 ★★★★★</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">该风味标签下暂无展示，欢迎尝试其他星空系列。</p>
+      <div class="engage">
+        <button class="pill-btn" id="likeBtn" aria-pressed="false">♡ 喜欢星空果冻 <span id="likeCount">286</span></button>
+        <button class="pill-btn" id="saveBtn" aria-pressed="false">☆ 收藏风味谱系</button>
+        <button class="pill-btn" id="copyBtn">⧉ 复制本页链接</button>
+        <button class="pill-btn" id="shareBtn">↗ 分享星空灵感</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 皇家历程 -->
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Royal Journey</span>
+        <h2 id="journeyTitle">皇家级工艺的四段旅程</h2>
+        <p>天美乌鸦星空果冻星空无限皇家并非一日而成，它来自四个阶段的持续打磨与反复验证。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="year">阶段一</span>
+          <h3>原料的夜空筛选</h3>
+          <p>从果源到糖源，团队以风味稳定性与晶体检出率为核心指标进行筛选。每一批原料都要完成色泽、香气与酸度三项记录，才能进入星空果冻的备选清单。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">阶段二</span>
+          <h3>低温冷萃与静置</h3>
+          <p>星空果冻的通透感来自低温冷萃与充分静置。皇家版延长了静置周期，让胶体结构更均匀，入口时能感受到更细腻的弹性与回甘。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">阶段三</span>
+          <h3>风味曲线的皇家校准</h3>
+          <p>天美乌鸦以甜度、酸度、香气留存三条曲线校准每一款风味，让星空无限的口感层次在舌尖依次展开，而不是同时涌上。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">阶段四</span>
+          <h3>包装与呈现的最后一公里</h3>
+          <p>皇家系列采用深空蓝与暖金搭配的视觉系统，外盒内衬以星轨纹样呼应乌鸦掠过的轨迹。我们希望开盒本身就是一次小小的观星仪式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section id="voices" class="alt" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">他们尝到的星空，各不相同</h2>
+        <p>来自不同生活方式的星空果冻体验记录，构成了天美乌鸦持续迭代的灵感来源。</p>
+      </div>
+      <div class="quotes">
+        <article class="quote">
+          <p>第一次吃到银河海盐青提时，我想到的是海边夜空的星河。清爽不腻，果冻的弹性刚刚好，后来办公室常备。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="喜爱星空果冻的用户林岚" width="120" height="120" loading="lazy">
+            <div><b>林岚</b><span>视觉设计师 · 上海</span></div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>皇家限定的金桂蜂蜜很惊喜，甜味是慢慢浮上来的，适合配一杯清茶。包装也很有仪式感，送朋友很合适。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="星空果冻爱好者周叙" width="120" height="120" loading="lazy">
+            <div><b>周叙</b><span>独立摄影师 · 成都</span></div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>星空无限系列的名字很浪漫，但真正打动我的是口感细节。深空黑加仑的浓郁和奶香平衡得很好，不抢戏。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="天美乌鸦星空果冻用户苏予" width="120" height="120" loading="lazy">
+            <div><b>苏予</b><span>甜品内容作者 · 杭州</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="pill-btn" id="authorBtn">ⓘ 品牌作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于星空果冻的常见问答</h2>
+        <p>整理自天美乌鸦星空果冻用户最常提到的几个问题，帮助你更了解星空无限与皇家系列。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天美乌鸦星空果冻星空无限皇家和普通果冻有什么区别？</summary>
+          <div class="ans">星空无限系列更强调晶体通透度与风味层次，皇家版则在静置周期与风味校准上更严苛。整体口感更细腻，甜度曲线也更缓慢，适合慢慢品尝。</div>
+        </details>
+        <details>
+          <summary>星空果冻适合什么场景食用？</summary>
+          <div class="ans">适合夜间独处、朋友小聚、节日分享等场景。清爽型风味如银河海盐青提适合日常，皇家限定款则更适合纪念日与礼赠场合。</div>
+        </details>
+        <details>
+          <summary>如何保存才能保持星空果冻的口感？</summary>
+          <div class="ans">建议冷藏保存并避免温度剧烈波动。开封后尽快食用，以保持果冻晶体的通透度与弹性。请避免阳光直射。</div>
+        </details>
+        <details>
+          <summary>皇家限定风味会长期供应吗？</summary>
+          <div class="ans">皇家限定按季节与批次推出，部分风味会轮换回归。关注品牌动态可以第一时间了解到新一批星空果冻的上线信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section id="join" aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">加入星空计划，第一时间收到皇家批次消息</h2>
+        <p>填写邮箱即可订阅天美乌鸦星空果冻星空无限皇家的风味资讯、批次预告与星空灵感专栏。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input type="email" id="subEmail" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" aria-label="页脚">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true"></span>天美乌鸦</div>
+        <p class="foot-note">天美乌鸦星空果冻星空无限皇家，以星空为灵感的果冻品牌。我们相信每一次品尝，都可以是一段无限延伸的夜空想象。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#flavor">星空风味</a></li>
+          <li><a href="#journey">皇家历程</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>星空系列</h4>
+        <ul>
+          <li><a href="#flavor">紫罗兰星云</a></li>
+          <li><a href="#flavor">银河海盐青提</a></li>
+          <li><a href="#flavor">皇冠蜂蜜金桂</a></li>
+          <li><a href="#flavor">极光香槟梨</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#join">订阅星空资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">品牌作者</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 天美乌鸦星空果冻星空无限皇家 · 品牌官方网站</span>
+      <span>星空无限 · 皇家级星空果冻体验</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">品牌作者信息</h3>
+    <p id="modalBody">天美乌鸦星空果冻内容团队由品牌策划、风味研发与视觉设计成员组成，长期记录星空果冻的风味实验与皇家批次进展。我们以星空无限为创作母题，持续输出可信、可读的品牌内容。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美乌鸦星空果冻星空无限皇家",
+  "alternateName":"天美乌鸦",
+  "description":"以星空为灵感的果冻品牌，提供星空果冻、星空无限系列与皇家限定风味。",
+  "url":"https://example.com/",
+  "slogan":"把一整片星空装进果冻",
+  "foundingDate":"2018",
+  "areaServed":"CN",
+  "brand":{"@type":"Brand","name":"天美乌鸦"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美乌鸦星空果冻星空无限皇家",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"天美乌鸦星空果冻星空无限皇家和普通果冻有什么区别？","acceptedAnswer":{"@type":"Answer","text":"星空无限系列更强调晶体通透度与风味层次，皇家版则在静置周期与风味校准上更严苛，整体口感更细腻。"}},
+    {"@type":"Question","name":"星空果冻适合什么场景食用？","acceptedAnswer":{"@type":"Answer","text":"适合夜间独处、朋友小聚、节日分享等场景，清爽型与皇家限定款分别对应日常与礼赠场合。"}},
+    {"@type":"Question","name":"如何保存才能保持星空果冻的口感？","acceptedAnswer":{"@type":"Answer","text":"建议冷藏保存并避免温度剧烈波动，开封后尽快食用，避免阳光直射。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 风味标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#flavorCards .card');
+  var emptyNote = document.getElementById('emptyNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢星空果冻 ' : '♡ 喜欢星空果冻 ';
+    toast(liked ? '已加入你的星空喜欢清单' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.classList.toggle('active', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏风味谱系' : '☆ 收藏风味谱系';
+    toast(saved ? '风味谱系已收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制，去分享星空灵感吧'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，去分享星空灵感吧');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '天美乌鸦星空果冻星空无限皇家',
+      text: '把一整片星空装进果冻，天美乌鸦星空无限皇家系列。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('感谢分享星空灵感'); })
+        .catch(function(){ toast('分享已取消'); });
+    } else {
+      toast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 作者弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var authorBtn = document.getElementById('authorBtn');
+  function openModal(){ modal.classList.add('open'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('open'); authorBtn.focus(); }
+  authorBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('subEmail');
+    var val = input.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      input.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！皇家批次消息将发送至 ' + val;
+    input.value = '';
+    toast('已加入星空计划，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
